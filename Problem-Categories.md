@@ -1,4 +1,3 @@
-# Problem Categories
 
 This page categorizes various types of number theory problems to help you navigate through different areas of interest. Each category contains a list of problems along with links to their respective pages, where you can find detailed descriptions and solutions.
 
