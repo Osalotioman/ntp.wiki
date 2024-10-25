@@ -1,4 +1,3 @@
-# Formatting Guidelines
 
 To maintain consistency and clarity throughout the Number Theory Problems wiki, please follow these formatting guidelines when contributing new problems, solutions, or content.
 
