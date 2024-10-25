@@ -1,4 +1,3 @@
----
 
 ## Contribute to the Collection
 
@@ -7,5 +6,3 @@
 - Join in creating a valuable resource for learning and exploring number theory concepts.
 
 Thank you for contributing and happy problem-solving!
-
----
