@@ -1,4 +1,3 @@
-# Contact
 
 We value your feedback, questions, and contributions! If you have any inquiries or suggestions regarding the Number Theory Problems wiki, please feel free to reach out through the following channels:
 
@@ -15,7 +14,7 @@ We value your feedback, questions, and contributions! If you have any inquiries 
 ## Email
 
 - **Contact via Email**: If you prefer to communicate via email, you can reach us at:
-  - **Email Address**: [osalotioman@gmail.com](mailto:osalotioman@gmail.com) *(replace with your actual email address)*
+  - **Email Address**: [osalotioman@gmail.com](mailto:osalotioman@gmail.com) 
 
 ---
 
