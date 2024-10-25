@@ -1,4 +1,3 @@
-# Useful Formulas
 
 This page lists some essential formulas in number theory that are commonly used for problem-solving. Each formula includes a brief explanation of its application.
 
