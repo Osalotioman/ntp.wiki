@@ -1,4 +1,3 @@
-# How to Add a Problem
 
 Contributing to the Number Theory Problems wiki is easy! Follow the steps below to add your own problems or interesting findings in number theory.
 
