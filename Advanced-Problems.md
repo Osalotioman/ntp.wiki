@@ -1,4 +1,3 @@
-# Advanced Problems
 
 This page features advanced-level number theory problems that explore complex topics, theorems, and applications. Each problem includes a brief description and links to solutions or related resources.
 
