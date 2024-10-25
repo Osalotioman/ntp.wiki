@@ -1,4 +1,4 @@
-# Introduction to Number Theory
+
 
 Number theory is a branch of mathematics focused on the study of integers and their properties. It covers topics like divisibility, prime numbers, modular arithmetic, and Diophantine equations, which are central to many mathematical problems.
 
