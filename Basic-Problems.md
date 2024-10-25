@@ -1,4 +1,3 @@
-# Basic Problems
 
 This page features fundamental number theory problems designed to help you understand basic concepts such as divisibility, prime numbers, and modular arithmetic. Each problem includes a brief description and links to solutions or related resources.
 
