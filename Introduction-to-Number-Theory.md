@@ -5,7 +5,7 @@ Number theory is a branch of mathematics focused on the study of integers and th
 ## Topics Covered in Number Theory
 
 ### 1. Divisibility
-- **Definition**: An integer \( a \) is divisible by another integer \( b \) if there exists an integer \( k \) such that \( a = b \cdot k \).
+- **Definition**: An integer \( a \) is divisible by another integer \( b \) if there exists an integer \( k \) such that $a = b \cdot k$.
 - Common concepts include greatest common divisors (GCD), least common multiples (LCM), and divisibility rules.
 
 ### 2. Prime Numbers
@@ -14,14 +14,14 @@ Number theory is a branch of mathematics focused on the study of integers and th
 
 ### 3. Modular Arithmetic
 - Modular arithmetic focuses on the remainders of integers when divided by a fixed number (modulus).
-- For example, in modulo 5 arithmetic, \( 7 \equiv 2 \pmod{5} \), meaning that 7 and 2 have the same remainder when divided by 5.
+- For example, in modulo 5 arithmetic, $7 \equiv 2 \pmod{5}$, meaning that 7 and 2 have the same remainder when divided by 5.
 
 ### 4. Diophantine Equations
 - These are equations where integer solutions are sought. Common examples include linear Diophantine equations and famous problems like Fermat's Last Theorem.
   
 ### 5. Famous Theorems in Number Theory
-- **Fermat's Little Theorem**: If \( p \) is a prime number and \( a \) is an integer not divisible by \( p \), then \( a^{p-1} \equiv 1 \pmod{p} \).
-- **Euler's Theorem**: For any integer \( a \) coprime to \( n \), \( a^{\phi(n)} \equiv 1 \pmod{n} \), where \( \phi(n) \) is Euler's totient function.
+- **Fermat's Little Theorem**: If $p$ is a prime number and $a$ is an integer not divisible by $p$, then $a^{p-1} \equiv 1 \pmod{p}$.
+- **Euler's Theorem**: For any integer $a$ coprime to $n$, $a^{\phi(n)} \equiv 1 \pmod{n}$, where $\phi(n)$ is Euler's totient function.
 
 ## Applications of Number Theory
 
