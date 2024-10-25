@@ -1,4 +1,3 @@
-# Solution Techniques
 
 This page provides an overview of various techniques and methods for solving number theory problems. Understanding these techniques will enhance your problem-solving skills and allow you to approach a wide range of problems effectively.
 
