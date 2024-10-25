@@ -1,4 +1,3 @@
-# Intermediate Problems
 
 This page features intermediate-level number theory problems that challenge your understanding of concepts such as GCD, LCM, congruences, and applications of theorems. Each problem includes a brief description and links to solutions or related resources.
 
