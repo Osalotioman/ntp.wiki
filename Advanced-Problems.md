@@ -19,7 +19,7 @@ This page features advanced-level number theory problems that explore complex to
 - **Solution**: [View Solution](Quadratic-Residues-Solution)
 
 ## Problem 5: Mersenne Primes
-- **Description**: Prove that if $p$ is prime, then $2^p - 1$ is prime (known as a Mersenne prime) for specific values of $p$.
+- **Description**: Prove that if $p$ is prime, then $2^{p} - 1$ is prime (known as a Mersenne prime) for specific values of $p$.
 - **Solution**: [View Solution](Mersenne-Primes-Solution)
 
 ---
