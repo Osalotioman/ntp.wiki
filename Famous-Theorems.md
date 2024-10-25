@@ -1,4 +1,3 @@
-# Famous Theorems
 
 This page highlights some of the most significant theorems in number theory. Each theorem is accompanied by a brief description and its importance in the field.
 
