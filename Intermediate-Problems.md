@@ -9,12 +9,12 @@ This page features intermediate-level number theory problems that challenge your
 - **Solution**: [View Solution](GCD-and-LCM-Solution)
 
 ## Problem 2: Applications of Fermat's Theorem
-- **Description**: Using Fermat's Little Theorem, prove that for any integer $ a $ not divisible by a prime $p$, $ a^{p-1} \equiv 1 \pmod{p} $. Then, verify the theorem for $ a = 2 $ and $ p = 5 $.
+- **Description**: Using Fermat's Little Theorem, prove that for any integer $a$ not divisible by a prime $p$, $a^{p-1} \equiv 1 \pmod{p}$. Then, verify the theorem for $a = 2$ and $p = 5$.
 - **Solution**: [View Solution](Applications-of-Fermats-Theorem-Solution)
 
 ## Problem 3: Congruences and Residues
 - **Description**: Solve the following congruence:
-  - $ 3x \equiv 9 \pmod{12} $
+  - $3x \equiv 9 \pmod{12}$
 - **Solution**: [View Solution](Congruences-and-Residues-Solution)
 
 ## Problem 4: Modular Inverses
